@@ -25,8 +25,9 @@ public class Checked_Exception {
 		System.out.println("Enter the Integer NUmber");
 		int a=sc.nextInt();
 		
-		System.out.println(a);
-		}
+		System.out.println("Given Inout "+a);
+		
+ 		}
 		catch(Exception e)
 		{
 			System.out.println(e);
